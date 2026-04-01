@@ -1,0 +1,128 @@
+@import '@fontsource/source-sans-3/400.css';
+@import '@fontsource/source-sans-3/500.css';
+@import '@fontsource/source-sans-3/600.css';
+@import '@fontsource/source-sans-3/700.css';
+@import '@fontsource/space-grotesk/500.css';
+@import '@fontsource/space-grotesk/600.css';
+@import '@fontsource/space-grotesk/700.css';
+
+:root {
+  --beige-25: #fdfaf5;
+  --beige-50: #fbf5ed;
+  --beige-75: #f8f1e8;
+  --beige-100: #f6efe6;
+  --warm-brown: #3f352c;
+  --warm-brown-soft: #5d5146;
+  --accent-blue: #7b8ca3;
+  --accent-purple: #9180a8;
+  --accent-sand: #b08a63;
+  --border-soft: rgba(107, 85, 65, 0.14);
+  --surface-glass: rgba(255, 251, 245, 0.68);
+  --surface-highlight: rgba(255, 255, 255, 0.52);
+  --radius-panel: 28px;
+  --radius-card: 22px;
+  --radius-pill: 999px;
+  --shadow-soft: 0 24px 60px rgba(74, 54, 37, 0.10);
+  --shadow-hover: 0 28px 80px rgba(74, 54, 37, 0.16);
+  --font-body: 'Source Sans 3', sans-serif;
+  --font-heading: 'Space Grotesk', sans-serif;
+  color: var(--warm-brown);
+  background:
+    radial-gradient(circle at top left, rgba(176, 138, 99, 0.20), transparent 30%),
+    radial-gradient(circle at top right, rgba(123, 140, 163, 0.18), transparent 24%),
+    linear-gradient(180deg, var(--beige-25) 0%, var(--beige-100) 100%);
+  font-family: var(--font-body);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+body,
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button,
+input,
+textarea {
+  border: 0;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+  font-family: var(--font-heading);
+  line-height: 1.05;
+}
+
+p {
+  margin: 0;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+}
+
+li {
+  list-style: none;
+}
+
+::selection {
+  background: rgba(145, 128, 168, 0.22);
+}
+
+@keyframes liftFade {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    box-shadow: var(--shadow-soft);
+  }
+
+  50% {
+    box-shadow: 0 26px 72px rgba(176, 138, 99, 0.20);
+  }
+}
